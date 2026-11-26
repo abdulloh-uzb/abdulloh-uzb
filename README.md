@@ -14,12 +14,3 @@ Backend developer from Uzbekistan. I build backends with **Python (FastAPI)** an
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-
-### Projects
-| Project | What it is | Stack |
-|---|---|---|
-| [HeyBazaar](https://github.com/abdulloh-uzb/robosell-magicbot-clone) | Sell through a Telegram Mini App store. Telegram and Instagram chats come into one inbox, an AI agent answers customers, and buyers pay with Payme or Click | Laravel 12, React, Reverb, Laravel AI |
-| [mini-erp](https://github.com/abdulloh-uzb/mini-erp) | ERP for a beverage store: stock, sales, debts, cash register, profit | Laravel 13, Inertia + React, Docker |
-| [go-microservices](https://github.com/abdulloh-uzb/go-microservices) | gRPC microservices with an HTTP API gateway | Go, gRPC, PostgreSQL, Kafka |
-| [stadium-reservation](https://github.com/abdulloh-uzb/stadium-reservation) | REST API for booking football pitches, with role-based access | Laravel 11, Sanctum, Docker |
-| [restapi-news](https://github.com/abdulloh-uzb/restapi-news) | REST API for a news site: posts, categories, comments | Laravel 10, Sanctum |
